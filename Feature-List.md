@@ -1,4 +1,4 @@
-### Features 
+#Features 
 
 ## Spots
 * Users can create a Spot (require log-in)
